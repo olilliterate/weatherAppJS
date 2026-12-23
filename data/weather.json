@@ -13,24 +13,24 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 10.13,
-    "feels_like": 9.6,
-    "temp_min": 9.76,
-    "temp_max": 10.32,
-    "pressure": 1019,
-    "humidity": 92,
-    "sea_level": 1019,
-    "grnd_level": 1014
+    "temp": 12.04,
+    "feels_like": 11.62,
+    "temp_min": 10.87,
+    "temp_max": 12.49,
+    "pressure": 1020,
+    "humidity": 89,
+    "sea_level": 1020,
+    "grnd_level": 1015
   },
-  "visibility": 10000,
+  "visibility": 7000,
   "wind": {
-    "speed": 6.17,
+    "speed": 7.72,
     "deg": 270
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1798012845,
+  "dt": 1798044802,
   "sys": {
     "type": 2,
     "id": 2084271,
@@ -42,5 +42,5 @@
   "id": 2653822,
   "name": "Cardiff",
   "cod": 200,
-  "_last_updated_utc": "2026-12-23T08:00:45.324Z"
+  "_last_updated_utc": "2026-12-23T16:56:21.279Z"
 }
